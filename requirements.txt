@@ -1,0 +1,9 @@
+
+streamlit
+google-genai
+python-dotenv
+faster-whisper
+sentence-transformers
+faiss-cpu
+pypdf
+edge-tts
